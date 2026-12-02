@@ -2,7 +2,7 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from "vue";
 
-const API = "http://localhost:5000";
+const API = "https://cloudops-sentinel-blev.onrender.com";
 
 // Dashboard data
 const cpuUsage = ref(0);
